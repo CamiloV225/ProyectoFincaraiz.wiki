@@ -5,6 +5,7 @@ fincaraiz.com.co
 
 **ID del dominio de registro:** 
 D607344-CO
+
 **URL del registrador:** 
 http://mi.com.co/
 **Fecha de actualización:** 
