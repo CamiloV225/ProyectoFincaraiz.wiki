@@ -1,4 +1,4 @@
-## Los resultados permitidos a partir de la búsqueda de WHOIS son:
+## Los resultados permitidos a partir de la búsqueda de WHOIS son
 
 **Nombre del dominio:**
 fincaraiz.com.co
