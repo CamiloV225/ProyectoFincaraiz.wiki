@@ -2,6 +2,7 @@
 
 **Nombre del dominio:**
 fincaraiz.com.co
+
 **ID del dominio de registro:** 
 D607344-CO
 **URL del registrador:** 
