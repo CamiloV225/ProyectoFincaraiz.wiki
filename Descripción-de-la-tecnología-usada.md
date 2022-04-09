@@ -1,3 +1,5 @@
+##Build With
+
 Fincaraiz.com.co fue construida con Microsoft Frontpage, el cual fue un editor de HTML para páginas web. Se descontinuó en 2007 y fue reemplazado por Microsoft Expression Web y Sharepoint Designer debido a que muchos consideraban que el código HTML generado por este era muy descuidado. También el build with menciona que debido al uso de ciertas funciones de Javascript la página contiene código generado, al menos inicialmente por Adobe Dreamweaver 
 
 
