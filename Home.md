@@ -1,4 +1,4 @@
-# Bienvenidos al proyecto Fincaraiz
+## Bienvenidos al proyecto Fincaraiz
 En esta wiki mostraremos una evaluación inicial de la pagina [www.fincaraiz.com.co](https://www.fincaraiz.com.co/) , pero antes de ello queremos mostrar nuestros objetivos específicos y general.
 
 ***Objetivo General***
