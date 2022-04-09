@@ -1,4 +1,4 @@
-### Los resultados permitidos a partir de la búsqueda de WHOIS mediante la pagina [www.godaddy.com](https://www.godaddy.com/) son:
+## Los resultados permitidos a partir de la búsqueda de WHOIS mediante la pagina [www.godaddy.com](https://www.godaddy.com/) son:
 
 **Nombre del dominio:**
 fincaraiz.com.co
