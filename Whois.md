@@ -1,6 +1,6 @@
 ## Los resultados permitidos a partir de la búsqueda de WHOIS son:
 
-Nombre del dominio: 
+** Nombre del dominio: **
 - fincaraiz.com.co
 ID del dominio de registro: 
 - D607344-CO
