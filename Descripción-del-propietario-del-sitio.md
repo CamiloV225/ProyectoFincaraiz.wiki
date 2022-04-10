@@ -1,6 +1,4 @@
-Gracias a la pagina co.godaddy.com pudimos ver cuales son los resultados del whois de Fincaraiz.com.co, debido a que esta pagina tiene un dominio privado hay algunas características de información que aparecen privadas.
-
-### Los resultados permitidos a partir de la búsqueda de WHOIS mediante la pagina [www.godaddy.com](https://www.godaddy.com/) son:
+### Gracias a la pagina [www.godaddy.com](https://www.godaddy.com/) pudimos ver cuales son los resultados del whois de Fincaraiz.com.co, debido a que esta pagina tiene un dominio privado hay algunas características de información que aparecen privadas, y los resultados  permitidos son:
 
 **Nombre del dominio:**
 fincaraiz.com.co
