@@ -1,0 +1,3 @@
+Un archivo robots.txt indica a los rastreadores de los buscadores a qué URLs de tu sitio pueden o no pueden acceder. El robots.txt de Fincaraiz.com.co está hecho solo para unos User-agent (robots/buscadores) en específico, como: Googlebot, Alexabot, LinkedInbot, Twitterbot, entre otros. Y a estos User-agent mencionados anteriormente no les es permitido entrar y rastrear ciertas urls de la página como: InsertResult.aspx, Legal.aspx, comparar_inmuebles.aspx, loginUser.aspx, entre otras más.
+
+[![robots-txt.png](https://i.postimg.cc/bvrzScGT/robots-txt.png)](https://postimg.cc/Ffttw6Vd)
