@@ -9,4 +9,4 @@ Dicho esto fincaraiz.com.co solo cuenta con sitemaps XML, y son los siguientes:
 - Sitemap:http://www.fincaraiz.com.co/sitemaps/SiteMapFCCOL_Clients_Index.xml 
 - Sitemap: http://www.fincaraiz.com.co/sitemaps/image_sitemap.xml 
 
-De los tres XML que proporciona, el primero es el principal, debido a que muestra información relevante a todos los inmuebles que se encuentran registrados en la página, mientras que los dos últimos son links que no proporcionan información.
+De los tres XML que proporciona, el primero es el principal, debido a que muestra información relevante a todos los inmuebles que se encuentran registrados en la página, luego en el segundo se muestra lo que hace parte de la indexación de los SiteMap, conteniendo en el dos XML, uno que indica que la ubicación de las URL cambian constantemente cada que se recargue la página y el otro sirve para adaptar el formato de fecha al W3C. El último te direcciona a un error 404, el cual significa que no es capaz de comunicarse con el servidor para este recurso.
