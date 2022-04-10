@@ -9,4 +9,4 @@ Dicho esto fincaraiz.com.co solo cuenta con sitemaps XML, y son los siguientes:
 - Sitemap:http://www.fincaraiz.com.co/sitemaps/SiteMapFCCOL_Clients_Index.xml 
 - Sitemap: http://www.fincaraiz.com.co/sitemaps/image_sitemap.xml 
 
-De los tres XML que proporciona, el primero es el principal, debido a que muestra información relevante a todos los inmuebles que se encuentran registrados en la página, mientras que los dos últimos son links que no proporcionan información
+De los tres XML que proporciona, el primero es el principal, debido a que muestra información relevante a todos los inmuebles que se encuentran registrados en la página, mientras que los dos últimos son links que no proporcionan información.
