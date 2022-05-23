@@ -1,0 +1,1 @@
+Los datos extraídos se podrían utilizar para realizar informes de la Secretaria de Vivienda Social de Cali para mostrar el panorama y/o comportamiento que vive la venta de apartamentos en la ciudad. También podrían ser de interés para las inmobiliarias tener una idea del mercado en la zona sur de la ciudad y realizar estrategias comerciales alrededor de esta información.
